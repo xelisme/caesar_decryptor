@@ -1,4 +1,4 @@
-# Simple Decryptor Made by reyvien xelisme
+# Simple Decryptor Made by xelisme
 
 ## How to use
 ````
